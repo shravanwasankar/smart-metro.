@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}Analytics{% endblock %}{% block crumb %}Analytics{% endblock %}{% block body %}
+<div class="heading"><div><small>DATA INSIGHTS</small><h1>Passenger Analytics</h1><p>Understand demand patterns across stations and time periods.</p></div></div><div class="notice">Charts are calculated from records stored in the local database.</div><article class="panel"><h3>Hourly passenger distribution</h3><canvas id="hour"></canvas></article><div class="cols"><article class="panel"><h3>Station comparison · last 7 days</h3><canvas id="station"></canvas></article><article class="panel"><h3>Daily passenger trend</h3><canvas id="daily"></canvas></article></div>
+{% endblock %}{% block scripts %}<script>
+const common={plugins:{legend:{display:false}},scales:{y:{beginAtZero:true},x:{grid:{display:false}}}};
+new Chart(document.getElementById('hour'),{type:'line',data:{labels:{{hourly|map(attribute='h')|list|tojson}},datasets:[{data:{{hourly|map(attribute='total')|list|tojson}},borderColor:'#367ee5',backgroundColor:'#e5efff',fill:true,tension:.3}]},options:common});
+new Chart(document.getElementById('station'),{type:'bar',data:{labels:{{by|map(attribute='name')|list|tojson}},datasets:[{data:{{by|map(attribute='total')|list|tojson}},backgroundColor:'#20a487'}]},options:{...common,indexAxis:'y'}});
+new Chart(document.getElementById('daily'),{type:'bar',data:{labels:{{daily|map(attribute='day')|list|tojson}},datasets:[{data:{{daily|map(attribute='total')|list|tojson}},backgroundColor:'#8b70d6'}]},options:common});
+</script>{% endblock %}
