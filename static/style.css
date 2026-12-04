@@ -862,4 +862,80 @@ th {
     }
 }
 
+/* ===== ANALYTICS PAGE ===== */
+
+.panel canvas {
+    width: 100% !important;
+    max-height: 350px;
+    margin-top: 15px;
+}
+
+.panel:has(canvas) {
+    min-width: 0;
+}
+
+.cols .panel {
+    min-width: 0;
+}
+
+#hour {
+    max-height: 320px;
+}
+
+#station,
+#daily {
+    max-height: 300px;
+}
+
+/* Analytics chart cards */
+
+.panel h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #26364d;
+}
+
+.panel {
+    overflow: hidden;
+}
+
+/* Analytics notice */
+
+.notice {
+    border-left: 4px solid #4386e8;
+    line-height: 1.5;
+}
+
+/* Responsive charts */
+
+@media (max-width: 900px) {
+    .cols {
+        grid-template-columns: 1fr;
+    }
+
+    .panel canvas {
+        max-height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .panel {
+        padding: 15px;
+    }
+
+    .panel h3 {
+        font-size: 15px;
+    }
+
+    #hour {
+        max-height: 250px;
+    }
+
+    #station,
+    #daily {
+        max-height: 250px;
+    }
+}
+
 
