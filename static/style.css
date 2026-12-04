@@ -938,4 +938,142 @@ th {
     }
 }
 
+/* ===== AI PREDICTION PAGE ===== */
+
+.inline {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.inline label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+    min-width: 220px;
+    color: #34445c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.inline select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    background: #f9fbfe;
+    color: #26364d;
+    font-size: 14px;
+    outline: none;
+}
+
+.inline select:focus {
+    border-color: #4386e8;
+    box-shadow: 0 0 0 3px rgba(67,134,232,0.12);
+}
+
+.inline button {
+    padding: 13px 20px;
+    background: #2869c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.inline button:hover {
+    background: #1955a8;
+}
+
+/* Prediction statistics */
+
+.stats article strong {
+    overflow-wrap: anywhere;
+}
+
+.stats article:first-child strong {
+    font-size: 22px;
+}
+
+/* Forecast chart */
+
+#forecast {
+    width: 100% !important;
+    max-height: 350px;
+    margin-top: 15px;
+}
+
+/* Forecast table */
+
+.panel table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.panel table th {
+    background: #f3f6fb;
+    color: #52627a;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.panel table td {
+    padding: 14px;
+    border-bottom: 1px solid #edf0f5;
+    color: #34445c;
+    font-size: 14px;
+}
+
+/* Model information */
+
+.fine {
+    background: #f1f5fb;
+    color: #65738a;
+    padding: 16px 18px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.fine b {
+    color: #34445c;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+    .inline {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .inline label {
+        min-width: 0;
+    }
+
+    .inline button {
+        width: 100%;
+    }
+
+    #forecast {
+        max-height: 260px;
+    }
+
+    .stats article:first-child strong {
+        font-size: 18px;
+    }
+
+    .fine {
+        padding: 13px;
+    }
+}
+
+
 
