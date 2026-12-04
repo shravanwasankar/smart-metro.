@@ -626,4 +626,240 @@ th {
     }
 }
 
+/* ===== PASSENGER RECORDS PAGE ===== */
+
+.gridform {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gridform label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #34445c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gridform input,
+.gridform select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    background: #f9fbfe;
+    color: #26364d;
+    font-size: 14px;
+    outline: none;
+}
+
+.gridform input:focus,
+.gridform select:focus {
+    border-color: #4386e8;
+    box-shadow: 0 0 0 3px rgba(67,134,232,0.12);
+}
+
+.gridform button {
+    align-self: end;
+    padding: 13px 18px;
+    background: #2869c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.gridform button:hover {
+    background: #1955a8;
+}
+
+/* Secondary export button */
+
+.button.secondary {
+    background: #eaf2ff;
+    color: #2869c7;
+    border: 1px solid #d5e5ff;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.button.secondary:hover {
+    background: #dceaff;
+}
+
+/* Records table */
+
+.panel table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.panel table th {
+    background: #f3f6fb;
+    color: #52627a;
+    text-align: left;
+    padding: 14px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.panel table td {
+    padding: 14px;
+    border-bottom: 1px solid #edf0f5;
+    color: #34445c;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.panel table tr:hover td {
+    background: #f9fbff;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+    .gridform {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gridform button {
+        width: 100%;
+    }
+
+    .heading {
+        gap: 12px;
+    }
+
+    .button.secondary {
+        display: inline-block;
+    }
+}
+
+/* ===== PASSENGER RECORDS PAGE ===== */
+
+.gridform {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gridform label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #34445c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gridform input,
+.gridform select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    background: #f9fbfe;
+    color: #26364d;
+    font-size: 14px;
+    outline: none;
+}
+
+.gridform input:focus,
+.gridform select:focus {
+    border-color: #4386e8;
+    box-shadow: 0 0 0 3px rgba(67,134,232,0.12);
+}
+
+.gridform button {
+    align-self: end;
+    padding: 13px 18px;
+    background: #2869c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.gridform button:hover {
+    background: #1955a8;
+}
+
+/* Secondary export button */
+
+.button.secondary {
+    background: #eaf2ff;
+    color: #2869c7;
+    border: 1px solid #d5e5ff;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.button.secondary:hover {
+    background: #dceaff;
+}
+
+/* Records table */
+
+.panel table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.panel table th {
+    background: #f3f6fb;
+    color: #52627a;
+    text-align: left;
+    padding: 14px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.panel table td {
+    padding: 14px;
+    border-bottom: 1px solid #edf0f5;
+    color: #34445c;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.panel table tr:hover td {
+    background: #f9fbff;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+    .gridform {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gridform button {
+        width: 100%;
+    }
+
+    .heading {
+        gap: 12px;
+    }
+
+    .button.secondary {
+        display: inline-block;
+    }
+}
+
 
