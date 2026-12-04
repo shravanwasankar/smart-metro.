@@ -1,3 +1,76 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% block title %}Smart Metro{% endblock %}</title><link rel="stylesheet" href="{{url_for('static',filename='style.css')}}"><script src="https://cdn.jsdelivr.net/npm/chart.js"></script></head><body>
-{% if session.get('ok') %}<div class="layout"><aside><a class="brand" href="/">🚇 <span><b>Smart Metro</b><small>Passenger Management</small></span></a><small class="navlabel">WORKSPACE</small><nav>
-<a href="/">▦ Dashboard</a><a href="/stations">▤ Stations</a><a href="/records">♙ Passenger Records</a><a href="/analytics">▥ Analytics</a><a href="/prediction">✧ AI Prediction</a><a href="/export">⇩ Export CSV</a></nav><div class="user">● Administrator <a href="/logout">Logout ↗</a></div></aside><main><header>METRO OPERATIONS / {% block crumb %}Overview{% endblock %}<span>● Demo environment</span></header><section>{% for cat,msg in get_flashed_messages(with_categories=true) %}<div class="flash {{cat}}">{{msg}}</div>{% endfor %}{% block body %}{% endblock %}</section><footer>Smart Metro Passenger & Metro Organisation System · Academic prototype · Simulated data</footer></main></div>{% else %}{% block public %}{% endblock %}{% endif %}</body></html>
+
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{% block title %}Smart Metro{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+{% if session.get('ok') %}
+
+<div class="layout">
+
+    <aside>
+        <a class="brand" href="/">
+            🚇
+            <span>
+                <b>Smart Metro</b>
+                <small>Passenger Management</small>
+            </span>
+        </a>
+
+        <small class="navlabel">WORKSPACE</small>
+
+        <nav>
+            <a href="/">▦ Dashboard</a>
+            <a href="/stations">▤ Stations</a>
+            <a href="/records">♙ Passenger Records</a>
+            <a href="/analytics">▥ Analytics</a>
+            <a href="/prediction">✧ AI Prediction</a>
+            <a href="/export">⇩ Export CSV</a>
+        </nav>
+
+        <div class="user">
+            ● Administrator
+            <a href="/logout">Logout ↗</a>
+        </div>
+    </aside>
+
+    <main>
+        <header>
+            METRO OPERATIONS / {% block crumb %}Overview{% endblock %}
+            <span>● Demo environment</span>
+        </header>
+
+        <section>
+            {% for cat,msg in get_flashed_messages(with_categories=true) %}
+                <div class="flash {{cat}}">{{msg}}</div>
+            {% endfor %}
+
+            {% block body %}{% endblock %}
+        </section>
+
+        <footer>
+            Smart Metro Passenger & Metro Organisation System ·
+            Academic prototype · Simulated data
+        </footer>
+    </main>
+
+</div>
+
+{% else %}
+
+    {% block public %}{% endblock %}
+
+{% endif %}
+
+{% block scripts %}{% endblock %}
+
+</body>
+</html>
